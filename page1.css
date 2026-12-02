@@ -1,3 +1,8 @@
+:root {
+    --primary: #FB5014;
+    --secondary: #569ed6;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -11,4 +16,15 @@ button, a {
 .container {
     padding-inline: clamp(20px, 5vw, 80px);
     width: 100%;
+}
+
+.logo, .logo span {
+    color: var(--primary);
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: clamp(13.5px, 3.375vw, 54px);
+}
+
+.logo span {
+    color: var(--secondary);
 }
