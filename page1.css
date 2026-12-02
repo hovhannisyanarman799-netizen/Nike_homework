@@ -19,22 +19,23 @@ button, a {
 }
 
 .header {
-    padding-block: 50px 70px;
+    padding-block: clamp(12.5px, 3.125vw, 50px) clamp(17.5px, 4.375vw, 70px);
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
 }
 
 .navigation {
     display: flex;
-    gap: 44px;
+    gap: clamp(11px, 2.75vw, 44px);
 }
 
 .navigation a {
     text-decoration: none;
     color: black;
     font-family: Montserrat;
-    font-size: clamp(18px, 1.5vw, 24px);
+    font-size: clamp(14px, 1.5vw, 24px);
     font-weight: 400;
 }
 
@@ -48,4 +49,37 @@ button, a {
 
 .logo span {
     color: var(--secondary);
+}
+
+.search {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 11px 17px;
+    gap: 30px;
+}
+
+.search input, .search input::placeholder {
+    border: none;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 16px;
+    color: black;
+    outline: none;
+    width: clamp(125px, 12vw, 195px);
+}
+
+.search svg {
+    width: clamp(20px, 1.875vw, 30px);
+}
+
+.search input::placeholder {
+    font-style: italic;
+}
+
+.search_btn {
+    background: none;
+    border: none;
 }
