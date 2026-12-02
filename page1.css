@@ -22,7 +22,8 @@ button, a {
     color: var(--primary);
     font-family: Montserrat;
     font-weight: 700;
-    font-size: clamp(13.5px, 3.375vw, 54px);
+    text-decoration: none;
+    font-size: clamp(24px, 3.375vw, 54px);
 }
 
 .logo span {
