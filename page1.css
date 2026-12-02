@@ -18,6 +18,26 @@ button, a {
     width: 100%;
 }
 
+.header {
+    padding-block: 50px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation {
+    display: flex;
+    gap: 44px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-family: Montserrat;
+    font-size: clamp(18px, 1.5vw, 24px);
+    font-weight: 400;
+}
+
 .logo, .logo span {
     color: var(--primary);
     font-family: Montserrat;
