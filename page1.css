@@ -122,3 +122,34 @@ button, a {
     box-shadow: 0 5px 7px var(--primary);
     color: white;
 }
+
+.image-div {
+    display: flex;
+    align-items: center;
+}
+
+.image-div > img {
+    aspect-ratio: 775/538;
+    width: clamp(193px, 48vw, 775px);
+}
+
+.variations {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(12.5px, 3.125vw, 50px);
+}
+
+.variations a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    width: clamp(30px, 6.25vw, 100px);
+}
+
+.variations a img {
+    width: 90%;
+}
+
