@@ -1,6 +1,6 @@
 :root {
-    --primary: #FB5014;
-    --secondary: #569ed6;
+    --primary: #007df1;
+    --secondary: #f25900;
 }
 
 * {
@@ -130,7 +130,6 @@ button, a {
 }
 
 .image-div > img {
-    aspect-ratio: 775/538;
     width: clamp(193px, 48vw, 775px);
 }
 

@@ -87,6 +87,7 @@ button, a {
 
 .main_section {
     display: flex;
+    align-items: center;
 }
 
 .desc {
@@ -130,7 +131,6 @@ button, a {
 }
 
 .image-div > img {
-    aspect-ratio: 775/538;
     width: clamp(193px, 48vw, 775px);
 }
 
