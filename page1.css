@@ -83,3 +83,42 @@ button, a {
     background: none;
     border: none;
 }
+
+.main_section {
+    display: flex;
+}
+
+.desc {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.desc h2, .desc span{
+    font-family: Montserrat;
+    color: black;
+    font-weight: 700;
+    font-size: clamp(31px, 7.7vw, 123px);
+}
+
+.desc span {
+    color: var(--secondary);
+}
+
+.desc p {
+    color: black;
+    font-family: Montserrat;
+    font-size: clamp(16px, 1.25vw, 20px);   
+}
+
+.shop_now {
+    padding: 16px 75px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: clamp(24px, 2vw, 32px);
+    background-color: var(--primary);
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0 5px 7px var(--primary);
+    color: white;
+}
